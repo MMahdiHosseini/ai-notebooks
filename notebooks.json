@@ -1,0 +1,19 @@
+{
+  "icons": { "Deep Learning": "brain" },
+  "notebooks": [
+    {
+      "domain": "Deep Learning",
+      "title": "NVDA Makert Price Model",
+      "description": "LSTM , GRU , Dense , with Conv1D Models for NVDA Market Price",
+      "url": "https://github.com/MMahdiHosseini/NVDA-Market-Price-Model/blob/master/finance_model.ipynb",
+      "readme": "https://github.com/MMahdiHosseini/MMahdiHosseini.github.io/blob/main/README.md",
+      "summary": ["Trying to match the ground truth of NVDA with LSTM GRU DENSE with Conv1D feature extractions.", "The Results Where not very well and enough but most likely BiLSTM Model will get the highest score in this research"],
+      "pinned": true,
+      "sources": [{ "title": "LSTM", "url": "https://deeplearning.cs.cmu.edu/S23/document/readings/LSTM.pdf" }]
+    }
+  ],
+  "projects": [
+    { "domain": "Deep Learning", "title": "Chat Bot", "description": "a chat bot that helps users understand evething about the subject and answer questions in that field", "due": "2027-03" }
+  ]
+}
+

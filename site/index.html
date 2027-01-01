@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' https: data:; font-src 'self' data:; connect-src 'self' https://raw.githubusercontent.com; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>AI Notebooks</title>
+  <link rel="icon" href="./assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/vendor/katex.min.css">
+  <link rel="stylesheet" href="./assets/vendor/highlight.css">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+</head>
+<body>
+  <div class="bg" aria-hidden="true"><div class="bg-glow"><i class="orb orb-gold"></i><i class="orb orb-teal"></i><i class="orb orb-indigo"></i></div><div class="bg-grid"></div><canvas id="net"></canvas></div>
+  <div class="app">
+    <aside id="side" class="panel"></aside>
+    <main id="main" class="panel"><section id="home"></section><section id="view" hidden></section></main>
+  </div>
+  <noscript><p>This site needs JavaScript.</p></noscript>
+  <script src="./assets/vendor/lucide.js"></script>
+  <script src="./assets/vendor/marked.js"></script>
+  <script src="./assets/vendor/purify.js"></script>
+  <script src="./assets/vendor/katex.min.js"></script>
+  <script src="./assets/vendor/highlight.js"></script>
+  <script src="./assets/js/network.js"></script>
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>

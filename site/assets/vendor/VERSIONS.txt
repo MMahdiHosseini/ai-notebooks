@@ -1,0 +1,5 @@
+marked 18.0.4
+dompurify 3.4.0
+katex 0.16.22
+@highlightjs/cdn-assets 11.11.1
+lucide 0.544.0
